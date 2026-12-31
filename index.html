@@ -1,0 +1,209 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex, nofollow">
+<meta name="description" content="Site de démonstration d'un électricien fictif à Dunkerque : dépannage, NF C 15-100, bornes de recharge, domotique.">
+<meta name="theme-color" content="#0f1f33">
+<title>Éclats de Courant – Électricien à Dunkerque (site de démonstration)</title>
+<link rel="icon" href="data:image/svg+xml,%3Csvg%20xmlns%3D'http%3A%2F%2Fwww.w3.org%2F2000%2Fsvg'%20viewBox%3D'0%200%2032%2032'%3E%3Crect%20width%3D'32'%20height%3D'32'%20rx%3D'8'%20fill%3D'%230f1f33'%2F%3E%3Ccircle%20cx%3D'16'%20cy%3D'16'%20r%3D'7'%20fill%3D'%2523fff'%2F%3E%3C%2Fsvg%3E">
+<style>
+*{box-sizing:border-box}html{scroll-behavior:smooth}
+body{margin:0;line-height:1.6;-webkit-font-smoothing:antialiased}
+img,svg{max-width:100%}
+a{color:inherit}
+.demo{background:#111;color:#fff;text-align:center;padding:8px 14px;font:600 13px/1.4 system-ui,sans-serif;letter-spacing:.3px}
+.wrap{max-width:1120px;margin:0 auto;padding:0 20px}
+.skip{position:absolute;left:-999px;top:0}.skip:focus{left:8px;background:#fff;padding:8px;z-index:9}
+header .nav{display:flex;align-items:center;justify-content:space-between;gap:16px;min-height:72px;flex-wrap:wrap}
+.brand{display:flex;align-items:center;gap:10px;text-decoration:none;font-weight:800}
+nav ul{display:flex;gap:22px;list-style:none;margin:0;padding:0;flex-wrap:wrap}
+nav a{text-decoration:none;font-weight:600;font-size:15px}
+section{padding:72px 0}
+h1,h2,h3{line-height:1.15;margin-top:0}
+h2{font-size:clamp(28px,4vw,40px);margin-bottom:12px}
+.lead{max-width:640px;margin:0 0 36px;font-size:17px}
+.grid{display:grid;gap:20px}
+.g3{grid-template-columns:repeat(3,1fr)}
+.g4{grid-template-columns:repeat(4,1fr)}
+.g2{grid-template-columns:1fr 1fr}
+.btn{display:inline-block;text-decoration:none;border:0;padding:14px 24px;font-weight:700;font-size:16px;cursor:pointer;font-family:inherit}
+.btn[disabled]{cursor:not-allowed;opacity:.75}
+.stars{letter-spacing:2px}
+blockquote{margin:0}
+.map{display:block;width:100%;height:auto;border-radius:16px}
+table{width:100%;border-collapse:collapse}
+th,td{text-align:left;padding:12px 8px;vertical-align:top}
+td:last-child,th:last-child{text-align:right;white-space:nowrap}
+label{display:block;font-weight:600;font-size:14px;margin:12px 0 4px}
+input,select,textarea{width:100%;padding:11px 12px;font:inherit;border-radius:8px}
+textarea{min-height:96px;resize:vertical}
+footer{padding:28px 0;text-align:center;font-size:14px}
+.hero-art svg{display:block;width:100%;height:auto}
+@media (max-width:860px){.g3,.g4{grid-template-columns:repeat(2,1fr)}.g2,.hero-grid{grid-template-columns:1fr!important}.hero-grid{padding-top:48px!important;padding-bottom:48px!important}section{padding:56px 0}}
+@media (max-width:540px){.g3,.g4{grid-template-columns:1fr}nav ul{gap:14px}header .nav{padding:10px 0}}
+@media (prefers-reduced-motion:reduce){html{scroll-behavior:auto}}
+
+:root{--ink:#0f1f33;--navy:#15304f;--amber:#ffb703;--bg:#f4f6f8;--muted:#4d5b6b;--line:#dde3ea}
+body{background:var(--bg);color:var(--ink);font-family:system-ui,-apple-system,"Segoe UI",Roboto,Arial,sans-serif}
+header{background:#fff;border-bottom:1px solid var(--line);position:sticky;top:0;z-index:5}
+.logo{display:grid;place-items:center;width:40px;height:40px;border-radius:10px;background:var(--ink);color:var(--amber)}
+.brand{font-size:19px}
+.nav .btn{padding:10px 16px;font-size:14px;border-radius:8px}
+.btn{background:var(--amber);color:var(--ink);border-radius:10px}
+.btn.ghost{background:transparent;color:#fff;border:2px solid rgba(255,255,255,.5)}
+.hero{background:linear-gradient(135deg,#0f1f33 0%,#1d4268 100%);color:#fff;position:relative;overflow:hidden}
+.hero:before{content:"";position:absolute;inset:0;background-image:linear-gradient(rgba(255,255,255,.05) 1px,transparent 1px),linear-gradient(90deg,rgba(255,255,255,.05) 1px,transparent 1px);background-size:36px 36px}
+.hero-grid{position:relative;display:grid;grid-template-columns:1.1fr .9fr;gap:40px;align-items:center;padding-top:80px;padding-bottom:80px}
+.kicker{display:inline-block;background:rgba(255,183,3,.15);color:var(--amber);border:1px solid rgba(255,183,3,.4);padding:5px 12px;border-radius:999px;font-size:13px;font-weight:700;letter-spacing:.5px;margin-bottom:18px}
+h1{font-size:clamp(36px,5.4vw,60px);letter-spacing:-1.5px;margin-bottom:20px}
+h1 span{color:var(--amber)}
+.hero p{font-size:18px;color:#d5e0ea;max-width:520px}
+.actions{display:flex;gap:12px;flex-wrap:wrap;margin-top:28px}
+.hero-art{background:rgba(255,255,255,.06);border:1px solid rgba(255,255,255,.14);border-radius:22px;padding:18px}
+.badges{background:#fff;border-bottom:1px solid var(--line)}
+.badges .wrap{display:grid;grid-template-columns:repeat(4,1fr);gap:12px;padding-top:20px;padding-bottom:20px;text-align:center;font-weight:700;font-size:14px}
+.card{background:#fff;border:1px solid var(--line);border-radius:16px;padding:26px}
+.ico{display:inline-grid;place-items:center;width:48px;height:48px;border-radius:12px;background:#fff4d6;font-size:24px;margin-bottom:16px}
+.card h3{font-size:19px;margin-bottom:8px}.card p{color:var(--muted);margin:0;font-size:15px}
+.price{margin-top:14px;font-weight:800;color:#0b5cad}
+.prices{background:#fff}
+.prices table{background:#fff;border:1px solid var(--line);border-radius:14px}
+.prices td{border-top:1px solid var(--line)}
+.prices tr:first-child td{border-top:0}
+.prices td:last-child{font-weight:800}
+.note{font-size:14px;color:var(--muted);margin-top:12px}
+.reviews{background:#e9eef3}
+.rev{background:#fff;border-radius:16px;padding:24px;border-top:4px solid var(--amber)}
+.rev .stars{color:#e09b00}
+.tag{display:inline-block;font-size:12px;font-weight:700;background:#eef1f4;color:#556;padding:3px 8px;border-radius:6px;margin-top:12px}
+.rev footer,.rev .who{font-weight:700;margin-top:12px}
+.info{background:var(--ink);color:#fff}
+.info h2{color:#fff}
+.hours td{border-top:1px solid rgba(255,255,255,.15)}
+.hours{width:100%}
+.contact-box{background:#fff;color:var(--ink);border-radius:18px;padding:26px}
+.contact-box input,.contact-box select,.contact-box textarea{border:1px solid #c9d2dc}
+.cta{background:var(--amber);text-align:center}
+.cta p{max-width:600px;margin:0 auto 22px}
+footer{background:#0a1626;color:#b9c6d3}
+@media (max-width:860px){.badges .wrap{grid-template-columns:repeat(2,1fr)}}
+</style>
+</head>
+<body>
+<a class="skip" href="#contenu">Aller au contenu</a>
+<div class="demo" role="note">Site de démonstration – entreprise fictive</div>
+
+<header><div class="wrap nav">
+<a class="brand" href="#"><span class="logo" aria-hidden="true"><svg width="22" height="22" viewBox="0 0 24 24" fill="currentColor"><path d="M13 2 4 14h6l-1 8 9-12h-6z"/></svg></span>Éclats de Courant</a>
+<nav aria-label="Navigation principale"><ul><li><a href="#services">Services</a></li><li><a href="#tarifs">Tarifs</a></li><li><a href="#avis">Avis</a></li><li><a href="#infos">Horaires</a></li><li><a href="#contact">Contact</a></li></ul></nav>
+</div></header>
+<main id="contenu">
+<section class="hero"><div class="wrap hero-grid">
+<div>
+<span class="kicker">Électricien à Dunkerque · entreprise fictive</span>
+<h1>Votre installation électrique, <span>sûre et aux normes</span>.</h1>
+<p>Dépannage, mise en conformité NF C 15-100, bornes de recharge et domotique. Un artisan fictif imaginé pour présenter un modèle de site vitrine.</p>
+<div class="actions"><a class="btn" href="#contact">Demander un devis</a><a class="btn ghost" href="tel:+33300000000">03 00 00 00 00</a></div>
+</div>
+<div class="hero-art" aria-hidden="true">
+<svg viewBox="0 0 400 320">
+<defs><linearGradient id="p" x1="0" x2="1"><stop offset="0" stop-color="#23486e"/><stop offset="1" stop-color="#16304d"/></linearGradient></defs>
+<rect x="90" y="20" width="220" height="280" rx="16" fill="url(#p)" stroke="#3c6289" stroke-width="3"/>
+<rect x="110" y="40" width="180" height="240" rx="8" fill="#0f2338"/>
+<g fill="#ffb703"><rect x="130" y="64" width="22" height="44" rx="3"/><rect x="162" y="64" width="22" height="44" rx="3"/><rect x="194" y="64" width="22" height="44" rx="3"/><rect x="226" y="64" width="22" height="44" rx="3"/></g>
+<g fill="#7fb3e0"><rect x="130" y="124" width="22" height="44" rx="3"/><rect x="162" y="124" width="22" height="44" rx="3"/><rect x="226" y="124" width="22" height="44" rx="3"/></g>
+<rect x="194" y="124" width="22" height="44" rx="3" fill="#e5533d"/>
+<g fill="#cfd9e3"><rect x="130" y="184" width="22" height="44" rx="3"/><rect x="162" y="184" width="22" height="44" rx="3"/><rect x="194" y="184" width="22" height="44" rx="3"/><rect x="226" y="184" width="22" height="44" rx="3"/></g>
+<g stroke="#ffb703" stroke-width="4" fill="none"><path d="M141 108v16h70v0"/><path d="M237 108v76"/></g>
+<g stroke="#7fb3e0" stroke-width="3" fill="none"><path d="M40 250 C60 220 40 200 70 180"/><path d="M360 90 C340 120 370 140 340 170"/></g>
+<circle cx="70" cy="176" r="8" fill="#ffb703"/><circle cx="340" cy="174" r="8" fill="#7fb3e0"/>
+<path d="M330 250 l-14 24h12l-4 20 20-28h-12l6-16z" fill="#ffb703"/>
+</svg>
+</div>
+</div></section>
+<div class="badges"><div class="wrap"><div>⚡ Dépannage rapide</div><div>📋 Norme NF C 15-100</div><div>🔌 Bornes de recharge</div><div>🏠 Domotique</div></div></div>
+
+<section id="services"><div class="wrap">
+<h2>Nos services</h2>
+<p class="lead">Des prestations présentées à titre d'exemple pour illustrer la mise en page d'un site d'électricien.</p>
+<div class="grid g4">
+<article class="card"><span class="ico" aria-hidden="true">🔧</span><h3>Dépannage électrique</h3><p>Recherche de panne, disjoncteur qui saute, prise ou éclairage défectueux.</p><div class="price">dès 79 €*</div></article>
+<article class="card"><span class="ico" aria-hidden="true">📋</span><h3>Mise aux normes NF C 15-100</h3><p>Diagnostic, tableau électrique, mise à la terre et protection différentielle.</p><div class="price">dès 450 €*</div></article>
+<article class="card"><span class="ico" aria-hidden="true">🔌</span><h3>Bornes de recharge</h3><p>Installation de bornes et prises renforcées pour véhicules électriques.</p><div class="price">dès 890 €*</div></article>
+<article class="card"><span class="ico" aria-hidden="true">🏠</span><h3>Domotique</h3><p>Éclairage piloté, volets, chauffage et scénarios connectés.</p><div class="price">sur devis*</div></article>
+</div></div></section>
+
+<section class="prices" id="tarifs"><div class="wrap">
+<h2>Tarifs indicatifs</h2>
+<p class="lead">Prix fictifs donnés à titre d'exemple, hors fournitures spécifiques.</p>
+<table>
+<tr><td>Déplacement et diagnostic de panne</td><td>à partir de 79 €</td></tr>
+<tr><td>Remplacement d'un tableau électrique (logement T3)</td><td>à partir de 1 200 €</td></tr>
+<tr><td>Mise en conformité NF C 15-100 partielle</td><td>à partir de 450 €</td></tr>
+<tr><td>Pose d'une borne de recharge 7 kW</td><td>à partir de 890 €</td></tr>
+<tr><td>Installation d'un éclairage connecté (par pièce)</td><td>à partir de 120 €</td></tr>
+</table>
+<p class="note">* Tarifs indicatifs de démonstration, non contractuels.</p>
+</div></section>
+
+<section class="reviews" id="avis"><div class="wrap">
+<h2>Avis clients</h2>
+<p class="lead">Ces avis sont des <strong>exemples fictifs</strong>, rédigés pour la démonstration. Ils ne proviennent d'aucun client réel.</p>
+<div class="grid g3">
+<article class="rev"><div class="stars" aria-label="5 étoiles sur 5">★★★★★</div><blockquote><p>« Intervention rapide pour un tableau qui disjonctait sans arrêt. Explications claires et travail propre. »</p></blockquote><div class="who">Camille R. — Dunkerque</div><span class="tag">Avis d'exemple</span></article>
+<article class="rev"><div class="stars" aria-label="5 étoiles sur 5">★★★★★</div><blockquote><p>« Borne de recharge installée dans le garage en une demi-journée. Devis respecté. »</p></blockquote><div class="who">Julien M. — Coudekerque-Branche</div><span class="tag">Avis d'exemple</span></article>
+<article class="rev"><div class="stars" aria-label="4 étoiles sur 5">★★★★☆</div><blockquote><p>« Mise aux normes avant la vente de notre maison, dossier bien expliqué. »</p></blockquote><div class="who">Sophie L. — Grande-Synthe</div><span class="tag">Avis d'exemple</span></article>
+</div></div></section>
+
+<section class="info" id="infos"><div class="wrap grid g2">
+<div>
+<h2>Horaires et accès</h2>
+<table class="hours">
+<tr><td>Lundi – Vendredi</td><td>8 h – 18 h</td></tr>
+<tr><td>Samedi</td><td>9 h – 12 h</td></tr>
+<tr><td>Dimanche</td><td>Fermé</td></tr>
+<tr><td>Urgences (démo)</td><td>Sur appel</td></tr>
+</table>
+<p><strong>Adresse fictive :</strong> 1 rue de l'Exemple, 59140 Dunkerque<br><strong>Téléphone fictif :</strong> 03 00 00 00 00</p>
+</div>
+<div><svg class="map" viewBox="0 0 480 300" role="img" aria-label="Carte schématique de l'emplacement fictif à Dunkerque">
+<rect width="480" height="300" fill="#e8eef4"/>
+<path d="M0 250 C120 230 200 270 320 245 S440 230 480 240 L480 300 L0 300Z" fill="#ffb703" opacity=".25"/>
+<g stroke="#ffffff" stroke-width="10" fill="none" stroke-linecap="round">
+<path d="M-10 80 L490 120"/><path d="M-10 190 L490 170"/><path d="M120 -10 L150 310"/><path d="M330 -10 L300 310"/>
+</g>
+<g stroke="#ffffff" stroke-width="4" fill="none"><path d="M-10 30 L490 50"/><path d="M230 -10 L240 310"/><path d="M420 -10 L410 310"/></g>
+<g fill="#ffffff" opacity=".55"><rect x="30" y="100" width="60" height="60" rx="4"/><rect x="170" y="100" width="45" height="50" rx="4"/><rect x="360" y="60" width="40" height="40" rx="4"/><rect x="30" y="205" width="70" height="30" rx="4"/><rect x="340" y="200" width="50" height="35" rx="4"/></g>
+<g transform="translate(300 150)"><path d="M0 0 C-18 -22 -26 -32 -26 -46 A26 26 0 1 1 26 -46 C26 -32 18 -22 0 0Z" fill="#ffb703" stroke="#fff" stroke-width="3"/><circle cx="0" cy="-46" r="9" fill="#fff"/></g>
+<text x="16" y="24" font-family="system-ui,sans-serif" font-size="13" fill="#333" opacity=".7">Dunkerque — emplacement fictif</text>
+</svg></div>
+</div></section>
+
+<section id="contact"><div class="wrap grid g2">
+<div>
+<h2>Demander un devis</h2>
+<p class="lead">Décrivez votre projet : dépannage, rénovation, borne ou domotique. Ce formulaire de démonstration n'envoie aucune donnée.</p>
+<p><a class="btn" href="tel:+33300000000">Appeler le 03 00 00 00 00</a></p>
+</div>
+<form class="contact-box" onsubmit="return false" aria-describedby="demo-form">
+<label for="e-nom">Nom</label><input id="e-nom" name="nom" autocomplete="off">
+<label for="e-tel">Téléphone</label><input id="e-tel" name="tel" type="tel" autocomplete="off">
+<label for="e-sujet">Type de travaux</label><select id="e-sujet"><option>Dépannage</option><option>Mise aux normes NF C 15-100</option><option>Borne de recharge</option><option>Domotique</option></select>
+<label for="e-msg">Votre message</label><textarea id="e-msg"></textarea>
+<p id="demo-form" class="note">Démo : ce formulaire est désactivé et n'envoie rien.</p>
+<button class="btn" type="button" disabled>Envoyer (démo désactivée)</button>
+</form>
+</div></section>
+
+<section class="cta"><div class="wrap">
+<h2>Un projet électrique à Dunkerque ?</h2>
+<p>Demandez un devis indicatif ou appelez pour un dépannage. (Site de démonstration : aucun contact réel.)</p>
+<a class="btn" style="background:#0f1f33;color:#fff" href="#contact">Obtenir un devis</a>
+</div></section>
+</main>
+<footer><div class="wrap">Site de démonstration – entreprise fictive. Éclats de Courant est un nom inventé ; coordonnées fictives.</div></footer>
+
+</body>
+</html>
